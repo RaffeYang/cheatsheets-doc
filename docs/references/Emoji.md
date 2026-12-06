@@ -976,4 +976,4 @@
 
 来源：[https://github.com/jaywcjlove/reference/blob/main/docs/emoji.md](https://github.com/jaywcjlove/reference/blob/main/docs/emoji.md)
 
-获取日期：2026-11-29
+获取日期：2026-12-06
